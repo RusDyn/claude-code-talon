@@ -1,0 +1,38 @@
+{
+  "python_tools": ["flake8", "black", "mypy", "pylint", "ruff", "isort"],
+  "js_tools": ["eslint", "prettier", "typescript"],
+  "general_tools": ["tests", "build"],
+  "tool_commands": {
+    "python": {
+      "flake8": "flake8 .",
+      "black": "black .",
+      "mypy": "mypy .",
+      "pylint": "pylint **/*.py",
+      "ruff": "ruff .",
+      "isort": "isort ."
+    },
+    "javascript": {
+      "eslint": "npm run lint",
+      "prettier": "npm run format",
+      "typescript": "npm run typecheck"
+    },
+    "general": {
+      "tests": "npm test || python -m pytest || echo 'No tests configured'",
+      "build": "npm run build || python setup.py build || echo 'No build configured'"
+    }
+  },
+  "fallback_commands": {
+    "check code": [
+      "npm run lint",
+      "flake8 .",
+      "ruff check .",
+      "echo 'No linter configured'"
+    ],
+    "format code": [
+      "npm run format",
+      "black .",
+      "prettier --write .",
+      "echo 'No formatter configured'"
+    ]
+  }
+}

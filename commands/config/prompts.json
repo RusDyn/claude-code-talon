@@ -1,0 +1,44 @@
+{
+  "templates": {
+    "analyze": "Please {action} this code",
+    "modify": "Please {action} this code to make it {quality}",
+    "add_feature": "Please add {feature} to this code",
+    "check_for": "Please review this code for {issue_type}"
+  },
+  "analysis_actions": ["explain", "review", "analyze", "summarize"],
+  "modifications": {
+    "refactor": {
+      "action": "refactor",
+      "quality": "cleaner and more efficient"
+    },
+    "optimize": {
+      "action": "optimize", 
+      "quality": "more performant"
+    },
+    "clean": {
+      "action": "refactor",
+      "quality": "cleaner and more maintainable"
+    },
+    "simplify": {
+      "action": "simplify",
+      "quality": "easier to understand"
+    }
+  },
+  "features": {
+    "add tests": "comprehensive unit tests",
+    "add types": "proper type annotations",
+    "add docs": "proper documentation and comments", 
+    "add logging": "appropriate logging statements",
+    "add error handling": "robust error handling"
+  },
+  "issue_types": {
+    "security": "security vulnerabilities",
+    "performance": "performance bottlenecks",
+    "bugs": "potential bugs and issues",
+    "style": "code style and formatting issues"
+  },
+  "manual_prompts": {
+    "debug": "Please help me debug this code and identify any issues",
+    "lint": "Please fix any linting issues in this code"
+  }
+}

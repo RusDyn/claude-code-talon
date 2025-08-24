@@ -1,0 +1,20 @@
+{
+  "defaults": {
+    "focus_delay": 200,
+    "restart_delay": 500,
+    "max_numbers": 10
+  },
+  "keybindings": {
+    "terminal_toggle": "ctrl-`",
+    "terminal_interrupt": "ctrl-c",
+    "terminal_maximize": "ctrl-shift-5"
+  },
+  "alternative_pronunciations": {
+    "claude": ["cloud", "clod"],
+    "explain": ["analyze", "describe"],
+    "refactor": ["clean", "improve"],
+    "debug": ["fix", "troubleshoot"],
+    "tests": ["test", "testing"],
+    "linter": ["lint", "check"]
+  }
+}
