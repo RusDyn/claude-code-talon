@@ -7,7 +7,6 @@ ctx = Context()
 # Match VS Code across platforms
 ctx.matches = r"""
 app.name: Visual Studio Code
-or app.exe: Code.exe
 """
 
 # Apply context to this module
