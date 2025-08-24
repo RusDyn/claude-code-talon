@@ -1,3 +1,4 @@
+-
 # Predefined Claude prompts using configurable settings
 
 claude explain: user.claude_send_prompt("explain")

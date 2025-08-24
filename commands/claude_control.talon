@@ -1,16 +1,17 @@
+-
 # Multi-instance VS Code switching
 switch code: key(alt-tab)
-switch window one: 
+switch window one:
     key(alt-tab)
     sleep(100ms)
     key(1)
 switch window two:
-    key(alt-tab) 
+    key(alt-tab)
     sleep(100ms)
     key(2)
 switch window three:
     key(alt-tab)
-    sleep(100ms) 
+    sleep(100ms)
     key(3)
 
 # Terminal control

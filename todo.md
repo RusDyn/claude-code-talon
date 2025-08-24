@@ -71,7 +71,7 @@ The goal: enable hands-free development and interaction with Claude Code.
     claude_control.talon  # switching, maximize, restart
     claude_prompts.talon  # predefined prompts
     claude_numbers.talon  # numeric answers (1–3)
-    settings.py           # configurable  
+    settings.py           # configurable
   prompts / variables
   README.md
   TODO.md

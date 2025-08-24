@@ -1,3 +1,4 @@
+-
 # Batch commands - demonstrates Python extensibility
 
 # Future extensibility examples:

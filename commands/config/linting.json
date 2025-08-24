@@ -1,26 +1,4 @@
 {
-  "python_tools": ["flake8", "black", "mypy", "pylint", "ruff", "isort"],
-  "js_tools": ["eslint", "prettier", "typescript"],
-  "general_tools": ["tests", "build"],
-  "tool_commands": {
-    "python": {
-      "flake8": "flake8 .",
-      "black": "black .",
-      "mypy": "mypy .",
-      "pylint": "pylint **/*.py",
-      "ruff": "ruff .",
-      "isort": "isort ."
-    },
-    "javascript": {
-      "eslint": "npm run lint",
-      "prettier": "npm run format",
-      "typescript": "npm run typecheck"
-    },
-    "general": {
-      "tests": "npm test || python -m pytest || echo 'No tests configured'",
-      "build": "npm run build || python setup.py build || echo 'No build configured'"
-    }
-  },
   "fallback_commands": {
     "check code": [
       "npm run lint",
@@ -34,5 +12,41 @@
       "prettier --write .",
       "echo 'No formatter configured'"
     ]
+  },
+  "general_tools": [
+    "tests",
+    "build"
+  ],
+  "js_tools": [
+    "eslint",
+    "prettier",
+    "typescript"
+  ],
+  "python_tools": [
+    "flake8",
+    "black",
+    "mypy",
+    "pylint",
+    "ruff",
+    "isort"
+  ],
+  "tool_commands": {
+    "general": {
+      "build": "npm run build || python setup.py build || echo 'No build configured'",
+      "tests": "npm test || python -m pytest || echo 'No tests configured'"
+    },
+    "javascript": {
+      "eslint": "npm run lint",
+      "prettier": "npm run format",
+      "typescript": "npm run typecheck"
+    },
+    "python": {
+      "black": "black .",
+      "flake8": "flake8 .",
+      "isort": "isort .",
+      "mypy": "mypy .",
+      "pylint": "pylint **/*.py",
+      "ruff": "ruff ."
+    }
   }
 }

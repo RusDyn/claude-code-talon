@@ -35,7 +35,7 @@ repos:
         language: python
         files: \.talon$
         pass_filenames: true
-        
+
       - id: json-config-validation
         name: JSON config validation
         entry: python scripts/validate_config.py

@@ -1,17 +1,38 @@
 {
+  "batch_sequences": {
+    "full_check": [
+      "check code",
+      "run tests",
+      "build project"
+    ],
+    "js_check": [
+      "run eslint",
+      "run typescript",
+      "run tests"
+    ],
+    "python_check": [
+      "run flake8",
+      "run mypy",
+      "run tests"
+    ]
+  },
+  "number_words": [
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten"
+  ],
   "settings": {
     "default_terminal_name": "claude",
     "focus_delay_ms": 200,
-    "restart_delay_ms": 500,
-    "max_numbers": 10
-  },
-  "batch_sequences": {
-    "full_check": ["check code", "run tests", "build project"],
-    "python_check": ["run flake8", "run mypy", "run tests"],
-    "js_check": ["run eslint", "run typescript", "run tests"]
-  },
-  "number_words": [
-    "zero", "one", "two", "three", "four", "five",
-    "six", "seven", "eight", "nine", "ten"
-  ]
+    "max_numbers": 10,
+    "restart_delay_ms": 500
+  }
 }

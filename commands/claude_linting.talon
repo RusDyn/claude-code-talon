@@ -1,3 +1,4 @@
+-
 # Linting and code quality commands using configurable settings
 
 # Python linting

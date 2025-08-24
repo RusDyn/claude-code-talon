@@ -1,20 +1,38 @@
 {
+  "alternative_pronunciations": {
+    "claude": [
+      "cloud",
+      "clod"
+    ],
+    "debug": [
+      "fix",
+      "troubleshoot"
+    ],
+    "explain": [
+      "analyze",
+      "describe"
+    ],
+    "linter": [
+      "lint",
+      "check"
+    ],
+    "refactor": [
+      "clean",
+      "improve"
+    ],
+    "tests": [
+      "test",
+      "testing"
+    ]
+  },
   "defaults": {
     "focus_delay": 200,
-    "restart_delay": 500,
-    "max_numbers": 10
+    "max_numbers": 10,
+    "restart_delay": 500
   },
   "keybindings": {
-    "terminal_toggle": "ctrl-`",
     "terminal_interrupt": "ctrl-c",
-    "terminal_maximize": "ctrl-shift-5"
-  },
-  "alternative_pronunciations": {
-    "claude": ["cloud", "clod"],
-    "explain": ["analyze", "describe"],
-    "refactor": ["clean", "improve"],
-    "debug": ["fix", "troubleshoot"],
-    "tests": ["test", "testing"],
-    "linter": ["lint", "check"]
+    "terminal_maximize": "ctrl-shift-5",
+    "terminal_toggle": "ctrl-`"
   }
 }

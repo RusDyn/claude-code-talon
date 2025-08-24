@@ -8,11 +8,12 @@ import os
 SETTINGS_DIR = os.path.dirname(__file__)
 CONFIG_DIR = os.path.join(SETTINGS_DIR, "config")
 
+
 def load_json_config(filename):
     """Load configuration from JSON file"""
     filepath = os.path.join(CONFIG_DIR, filename)
     try:
-        with open(filepath, 'r', encoding='utf-8') as f:
+        with open(filepath, "r", encoding="utf-8") as f:
             return json.load(f)
     except FileNotFoundError:
         print(f"Warning: Config file {filename} not found")
@@ -20,6 +21,7 @@ def load_json_config(filename):
     except json.JSONDecodeError as e:
         print(f"Error parsing {filename}: {e}")
         return {}
+
 
 # Load all configuration files
 prompts_config = load_json_config("prompts.json")
@@ -105,8 +107,10 @@ terminal_settings = terminal_config.get("settings", {})
 TERMINAL_SETTINGS = {
     "default_terminal_name": terminal_settings.get("default_terminal_name", "claude"),
     "focus_delay_ms": terminal_settings.get("focus_delay_ms", DEFAULT_FOCUS_DELAY),
-    "restart_delay_ms": terminal_settings.get("restart_delay_ms", DEFAULT_RESTART_DELAY),
-    "max_numbers": terminal_settings.get("max_numbers", MAX_NUMBERS)
+    "restart_delay_ms": terminal_settings.get(
+        "restart_delay_ms", DEFAULT_RESTART_DELAY
+    ),
+    "max_numbers": terminal_settings.get("max_numbers", MAX_NUMBERS),
 }
 
 # Batch sequences and other terminal config

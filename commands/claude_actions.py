@@ -13,6 +13,7 @@ or app.exe: Code.exe
 # Apply context to this module
 ctx.settings = {}
 
+
 @mod.action
 def claude_send_prompt(prompt_key: str):
     """Send a predefined Claude prompt"""
@@ -20,11 +21,12 @@ def claude_send_prompt(prompt_key: str):
         prompt = CLAUDE_PROMPTS[prompt_key]
     else:
         prompt = f"Unknown prompt: {prompt_key}"
-    
+
     actions.key("ctrl-`")
     actions.sleep(f"{TERMINAL_SETTINGS['focus_delay_ms']}ms")
     actions.insert(prompt)
     actions.key("enter")
+
 
 @mod.action
 def claude_run_command(command_key: str):
@@ -33,11 +35,12 @@ def claude_run_command(command_key: str):
         command = LINTING_COMMANDS[command_key]
     else:
         command = f"echo 'Unknown command: {command_key}'"
-    
+
     actions.key("ctrl-`")
     actions.sleep(f"{TERMINAL_SETTINGS['focus_delay_ms']}ms")
     actions.insert(command)
     actions.key("enter")
+
 
 @mod.action
 def claude_send_text(text: str):
@@ -47,6 +50,7 @@ def claude_send_text(text: str):
     actions.insert(text)
     actions.key("enter")
 
+
 @mod.action
 def claude_send_number(number: str):
     """Send a number to Claude for option selection"""
@@ -54,6 +58,7 @@ def claude_send_number(number: str):
     actions.sleep(f"{TERMINAL_SETTINGS['focus_delay_ms']}ms")
     actions.insert(number)
     actions.key("enter")
+
 
 @mod.action
 def claude_send_numbers(numbers: list):
@@ -66,11 +71,13 @@ def claude_send_numbers(numbers: list):
         actions.insert(str(num))
         actions.key("enter")
 
+
 @mod.action
 def claude_focus():
     """Focus the Claude terminal"""
     actions.key("ctrl-`")
     actions.sleep(f"{TERMINAL_SETTINGS['focus_delay_ms']}ms")
+
 
 @mod.action
 def claude_restart():
@@ -81,7 +88,8 @@ def claude_restart():
     actions.sleep(f"{TERMINAL_SETTINGS['restart_delay_ms']}ms")
     actions.insert("claude")
     actions.key("enter")
-    
+
+
 @mod.action
 def claude_batch_commands(command_list: list):
     """Execute multiple commands in sequence (for future extensibility)"""
